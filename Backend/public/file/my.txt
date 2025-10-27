@@ -1,0 +1,17 @@
+Arsal Fahrulloh
+
+*Menampilkan bilangan 0 sampai 10
+
+integer sampai_angka = 11
+perulangan(angka = 0; angka < pajang(sampai_angka); anngka++){
+	tampilkan angka
+}
+
+
+
+*Menampilkan bilangan 2,4,6,8 sampai 12
+
+integer sampai_angka = 12
+perulangan(angka = 2; angka <= sampai_angka; angka = angka + 2){
+    tampilkan angka
+}
